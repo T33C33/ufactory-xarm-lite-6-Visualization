@@ -1,0 +1,33 @@
+[0.036s] Invoking command in '/home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description -- -j4 -l4
+[0.912s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.876s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.170s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.690s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.690s] -- Configured 'flake8' exclude dirs and/or files: 
+[2.753s] -- Added test 'lint_cmake' to check CMake code style
+[2.754s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.761s] -- Added test 'xmllint' to check XML markup files
+[2.765s] -- Configuring done (2.6s)
+[3.311s] -- Generating done (0.4s)
+[3.341s] -- Build files have been written to: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description
+[3.379s] Invoked command in '/home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description -- -j4 -l4
+[3.391s] Invoking command in '/home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description
+[3.402s] -- Install configuration: ""
+[3.403s] -- Execute custom install script
+[3.403s] -- Symlinking: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ufactory-xarm-lite-6_description/launch/display.launch.py
+[3.419s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ament_index/resource_index/package_run_dependencies/ufactory-xarm-lite-6_description
+[3.419s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ament_index/resource_index/parent_prefix_path/ufactory-xarm-lite-6_description
+[3.420s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ufactory-xarm-lite-6_description/environment/ament_prefix_path.sh
+[3.420s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ufactory-xarm-lite-6_description/environment/ament_prefix_path.dsv
+[3.420s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ufactory-xarm-lite-6_description/environment/path.sh
+[3.420s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ufactory-xarm-lite-6_description/environment/path.dsv
+[3.420s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ufactory-xarm-lite-6_description/local_setup.bash
+[3.420s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ufactory-xarm-lite-6_description/local_setup.sh
+[3.421s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ufactory-xarm-lite-6_description/local_setup.zsh
+[3.422s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ufactory-xarm-lite-6_description/local_setup.dsv
+[3.423s] -- Symlinking: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ufactory-xarm-lite-6_description/package.dsv
+[3.438s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ament_index/resource_index/packages/ufactory-xarm-lite-6_description
+[3.439s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ufactory-xarm-lite-6_description/cmake/ufactory-xarm-lite-6_descriptionConfig.cmake
+[3.439s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ufactory-xarm-lite-6_description/cmake/ufactory-xarm-lite-6_descriptionConfig-version.cmake
+[3.439s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ufactory-xarm-lite-6_description/package.xml
+[3.445s] Invoked command in '/home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description

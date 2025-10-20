@@ -1,0 +1,1 @@
+/home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description/ament_cmake_environment_hooks/local_setup.bash

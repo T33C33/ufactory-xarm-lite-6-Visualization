@@ -1,0 +1,8 @@
+source;share/ufactory-xarm-lite-6_description/hook/cmake_prefix_path.ps1
+source;share/ufactory-xarm-lite-6_description/hook/cmake_prefix_path.dsv
+source;share/ufactory-xarm-lite-6_description/hook/cmake_prefix_path.sh
+source;share/ufactory-xarm-lite-6_description/local_setup.bash
+source;share/ufactory-xarm-lite-6_description/local_setup.dsv
+source;share/ufactory-xarm-lite-6_description/local_setup.ps1
+source;share/ufactory-xarm-lite-6_description/local_setup.sh
+source;share/ufactory-xarm-lite-6_description/local_setup.zsh

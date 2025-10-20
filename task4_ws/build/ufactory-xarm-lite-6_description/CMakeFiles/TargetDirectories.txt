@@ -1,0 +1,9 @@
+/home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description/CMakeFiles/uninstall.dir
+/home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description/CMakeFiles/ufactory-xarm-lite-6_description_uninstall.dir
+/home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description/CMakeFiles/test.dir
+/home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description/CMakeFiles/edit_cache.dir
+/home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description/CMakeFiles/rebuild_cache.dir
+/home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description/CMakeFiles/list_install_components.dir
+/home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description/CMakeFiles/install.dir
+/home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description/CMakeFiles/install/local.dir
+/home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description/CMakeFiles/install/strip.dir

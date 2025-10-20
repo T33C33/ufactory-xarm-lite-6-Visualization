@@ -1,0 +1,35 @@
+[4.922s] Invoking command in '/home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description -- -j4 -l4
+[4.968s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[5.688s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[5.699s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[5.889s] -- Added test 'flake8' to check Python code syntax and style conventions
+[5.891s] -- Configured 'flake8' exclude dirs and/or files: 
+[5.891s] -- Added test 'lint_cmake' to check CMake code style
+[5.891s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[5.895s] -- Added test 'xmllint' to check XML markup files
+[5.896s] -- Configuring done (0.9s)
+[6.137s] -- Generating done (0.2s)
+[6.139s] -- Build files have been written to: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description
+[6.167s] Invoked command in '/home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description -- -j4 -l4
+[6.178s] Invoking command in '/home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description
+[6.187s] -- Install configuration: ""
+[6.187s] -- Execute custom install script
+[6.188s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ufactory-xarm-lite-6_description/launch/display.launch.py
+[6.188s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ufactory-xarm-lite-6_description/urdf/ufactory-xarm-lite-6.urdf
+[6.189s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ufactory-xarm-lite-6_description/meshes/gripper_lite.stl
+[6.189s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ufactory-xarm-lite-6_description/meshes/link1.stl
+[6.190s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ufactory-xarm-lite-6_description/meshes/link2.stl
+[6.190s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ufactory-xarm-lite-6_description/meshes/link3.stl
+[6.190s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ufactory-xarm-lite-6_description/meshes/link4.stl
+[6.190s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ufactory-xarm-lite-6_description/meshes/link5.stl
+[6.191s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ufactory-xarm-lite-6_description/meshes/link6.stl
+[6.191s] -- Up-to-date symlink: /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/install/ufactory-xarm-lite-6_description/share/ufactory-xarm-lite-6_description/meshes/link_base.stl
+[6.191s] [31mCMake Error at ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:100 (message):
+[6.191s]   ament_cmake_symlink_install_directory() can't find
+[6.192s]   '/home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/ufactory-xarm-lite-6_description/rviz'
+[6.192s] Call Stack (most recent call first):
+[6.192s]   ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:323 (ament_cmake_symlink_install_directory)
+[6.192s]   cmake_install.cmake:46 (include)
+[6.192s] 
+[6.192s] [0m
+[6.193s] Invoked command in '/home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/t33c33/Documents/Aurora_Robotics_Training/TeeCee-task-4/task4_ws/build/ufactory-xarm-lite-6_description
